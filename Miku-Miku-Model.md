@@ -26,7 +26,7 @@
 * Objset Database（模型数据库）
   * 模型数据库包含游戏中每个模型与子模型的相关信息。
   * 需要保存前更正子模型的ID。
-  * 文件名为**obj_db.bin**。如果是存在于追加数据，那么它的文件名将是***mdata_obj_db.bin**。
+  * 文件名为**obj_db.bin**。如果是存在于追加数据，那么它的文件名将是**mdata_obj_db.bin**。
   * 文件存在于**rom\objset**。
 * Texture Database（贴图数据库）
   * 贴图数据库包含游戏中每一贴图的名称与ID。
@@ -42,5 +42,5 @@
 * Motion Database（动作数据库）
 * 动作数据库包含游戏中每一个动作数据的信息。
 * 移植与被移植的动作数据都必须拥有动作数据库。
-* 文件存在**mot_db.farc**。如果是存在于追加数据，那么它的文件名将是***mdata_mot_db.farc**。（需解包.farc，导入其中的bin文件）
+* 文件存在**mot_db.farc**。如果是存在于追加数据，那么它的文件名将是**mdata_mot_db.farc**。（需解包.farc，导入其中的bin文件）
 * 文件存在于**rom\rob**。
